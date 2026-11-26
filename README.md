@@ -1,6 +1,6 @@
 # Hi 👋 I'm Semih
 
-### Frontend-Focused Software Engineer · React, Next.js, TypeScript, .NET, C# & Node.js
+### Full-Stack Software Engineer · React, Next.js, TypeScript, .NET, C# & Node.js
 
 I build accessible, real-time web applications in FinTech and RegTech.
 My work connects frontend engineering with backend development,
